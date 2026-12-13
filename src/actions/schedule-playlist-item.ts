@@ -61,7 +61,7 @@ const schedulePlaylistItem = {
         throw new Error('API key is required');
       }
 
-      let assetId = null;
+      let assetId;
       const isNewAsset = bundle.inputData.is_new_asset;
 
       if (isNewAsset) {
