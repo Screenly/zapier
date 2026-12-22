@@ -24,7 +24,7 @@
   "lint-staged": "{\"*.{js,jsx,ts,tsx}\": [\"eslint --fix\", \"prettier --write\"]}",
   "private": true,
   "dependencies": {
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.6",
     "zapier-platform-core": "16.5.0"
   },
   "devDependencies": {
